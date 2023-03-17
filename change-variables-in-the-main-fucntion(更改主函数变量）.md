@@ -17,4 +17,4 @@
 > x=intchange(x,y);
 *但是，但是，这个return 只能返回一个呀，就只能有一个值被传回来。那要是想返回几个呢，或者说想，改变主函数中几个变量的值呢？
 ### 指针可以帮你解决
-`函数指针function pointer`
+[function pointer](https://github.com/YoYoloone/C-C--primer-plus/wiki/%E5%87%BD%E6%95%B0%E6%8C%87%E9%92%88function-pointer)
