@@ -52,6 +52,6 @@
 * void functionname( void);最好在无参数时写这样的形式
 * void functionname(   );这样也是对的，但是不太好，以前的版本标准，会默认参数类型为int，但是现在的版本默认为无参。
 
-### 下一节递归
+### [递归](https://github.com/YoYoloone/C-C---primer-plus/wiki/my-first-page-(%E9%80%92%E5%BD%92%E6%88%91%E5%BC%80%E5%A7%8B%E7%9A%84%E8%B5%B7%E7%82%B9%EF%BC%89)
 
 
