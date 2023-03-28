@@ -43,7 +43,7 @@ Welcome to the C-primer-plus wiki!
 
 ***
 > 所有C函数皆平等，每个函数都可以调用其他函数，被调用包括main。（这与Pascal和Modula-有所差异），main有些特别，那就是所有函数放在一起时，都是最先执行，main的第一句语句。
-**编译  多源文件代码文件 的程序**
+* **[编译多源代码文件的程序](https://github.com/YoYoloone/C-C---primer-plus/wiki/_new)**
 
 
 
