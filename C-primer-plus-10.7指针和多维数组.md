@@ -43,7 +43,18 @@
 
 ### 10.7.2 指针的兼容性
 
-* 我们可以把int类型的数据直接赋值给double类型的变量。但是指针可以这样做吗？试一下。
+* 我们可以把int类型的数据直接赋值给double类型的变量。但是指针可以这样做吗？试一下。我想要高效的的使用函数来处理数组，就必须知道指针的工作原理。
+
+* 这里的重点就是，指针不能使用不同于指针类型的地址进行赋值。不能将const指针赋值给非const指针。
+
+![image](https://user-images.githubusercontent.com/115769556/232483985-32b80619-bdfb-4044-addd-69658536503f.png)
+
+
+
+![image](https://user-images.githubusercontent.com/115769556/232483882-c087eff4-a7d2-46f0-b2ae-ae59edbbface.png)
+
+
+> 参考 code C primer plus 10.7.2
 
 
 
