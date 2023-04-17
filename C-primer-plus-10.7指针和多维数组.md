@@ -59,7 +59,8 @@
 
 
 
-### 10.7.3函数与多维数组
+### [C primer plus 10.7.3函数与多维数组](https://github.com/YoYoloone/C-C---primer-plus/wiki/C-primer-plus-10.7.3%E5%87%BD%E6%95%B0%E4%B8%8E%E5%A4%9A%E7%BB%B4%E6%95%B0%E7%BB%84)
+
 
 
 
