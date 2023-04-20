@@ -16,3 +16,4 @@
 
 
 *  C程序如何处理键盘输入？什么叫缓冲输入文件？什么叫标准输入文件？
+> 那我们就必须了解一下什么叫[缓冲区](https://github.com/YoYoloone/C-C---primer-plus/wiki/C-primer-plus-8.2%E7%BC%93%E5%86%B2%E5%8C%BA)
