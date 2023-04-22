@@ -25,4 +25,4 @@
 * [图形用户界面（GUI)](https://baike.baidu.com/item/GUI/479966?fromtitle=%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2&fromid=8146283&fr=aladdin)
 
 
-> [重定向和文件](https://github.com/YoYoloone/C-C---primer-plus/wiki/C-primer-plus-8.4%E9%87%8D%E5%AE%9A%E5%90%91%E5%92%8C%E6%96%87%E4%BB%B6)
+> [8.4重定向和文件](https://github.com/YoYoloone/C-C---primer-plus/wiki/C-primer-plus-8.4%E9%87%8D%E5%AE%9A%E5%90%91%E5%92%8C%E6%96%87%E4%BB%B6)
