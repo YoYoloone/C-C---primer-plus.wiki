@@ -17,6 +17,15 @@
 * 为什么是-1，因为-1不对应任何字符。getchar()的返回值通常都介于0~127。（EOF在文中是不能找到与它值相同的字符）
 * while((ch=getchar())!=EOF)者意味着我们通过输入字符得到的返回值，与EOF比较，检验是否已到文本末尾。
 
+
+### ASCII表
+![ascii-1-1](https://user-images.githubusercontent.com/115769556/233843495-4e58ab4e-336c-41a2-b9fe-030573977e3c.png)
+
+
+![ascii-2-1](https://user-images.githubusercontent.com/115769556/233843860-818f2b0d-b11a-4c4a-9ddb-8259267a0e16.png)
+
+
+
 ###模拟EOF和图形用户界面
 
 * 模拟EOF 
